@@ -1,0 +1,26 @@
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+public void Dad{
+    int dadmoney=100;
+    void dadpro(){
+        System.out.println("Dad money is  "+dadmoney);
+    }
+}
+public void Child extends Dad{
+    int childmoney=50;
+    void childpro(){
+        System.out.println("child money is  "+childmoney);
+    }
+}
+
+class Main
+{
+	public static void main(String[] args) {
+		System.out.println("*****Inheritance*****");
+	}
+}
